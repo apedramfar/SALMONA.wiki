@@ -8,8 +8,8 @@ SALMONA provides modular bioinformatics workflows for *Salmonella* whole-genome 
 
 Detailed instructions, software requirements and references are available in the individual module README files.
 
-Visit the [[SALMONA repository](https://github.com/apedramfar/SALMONA)](https://github.com/apedramfar/SALMONA) to explore the workflows and documentation.
+Visit the [SALMONA repository](https://github.com/apedramfar/SALMONA) to explore the workflows and documentation.
 
 ## Feedback
 
-Feedback and suggestions are welcome through [[GitHub Issues](https://github.com/apedramfar/SALMONA/issues)](https://github.com/apedramfar/SALMONA/issues).
+Feedback and suggestions are welcome through [GitHub Issues](https://github.com/apedramfar/SALMONA/issues).
